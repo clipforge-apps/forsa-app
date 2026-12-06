@@ -1,0 +1,26 @@
+{
+  "name": "forsa",
+  "version": "1.0.0",
+  "description": "فرصة: Moroccan micro-task marketplace MVP",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/api.test.js",
+    "e2e": "node scripts/e2e2.js",
+    "backup": "node scripts/backup.js",
+    "restore-test": "node scripts/restore-test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
